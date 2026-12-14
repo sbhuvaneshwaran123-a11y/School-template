@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+
+{% block Title %} Update Page {% endblock %}
+
+{% block content %}
+
+<div class="form">
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <div class="inputs">
+            <label>User Name</label>
+            <input type="text" name="uname" value="{{ updata.uname }}">
+        </div>
+
+        <div class="inputs">
+            <label>User Email</label>
+            <input type="email" name="uemail" value="{{ updata.uemail }}">
+        </div>
+
+        <div class="inputs">
+            <label>User Password</label>
+            <input type="password" name="upassword" value="{{ updata.upassword }}">
+        </div>
+
+        <div class="inputs">
+            <button type="submit">Update</button>
+        </div>
+
+    </form>
+
+</div>
+
+{% endblock %}

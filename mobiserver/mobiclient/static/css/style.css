@@ -1,0 +1,778 @@
+
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+.logo{
+    padding: 10px 0px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    width: 400px;
+    margin: -25px -5px;
+}
+.logoimg img{
+    width: 15%;
+    padding:10px 0px;
+    left: 10px;
+    margin: 10px -80px;
+}
+.micon i {
+    font-size: 30px ;
+    padding: 10px;
+    color: #fff;
+    display: none;
+}
+.menus {
+    padding: 0px 10px;
+    margin: 0px -100px;
+}
+
+.menus ul li{
+    list-style-type: none;
+    padding: 10px;
+    display:inline-block;
+}
+.menus ul li:hover{
+    background-color:#f1b23c;
+    transition: all 1s ease-in-out;
+    border-radius: 10px;
+}
+.menus ul li a{
+    text-decoration: none;
+    font-size: 18px;
+    color: #fff;
+}
+.menus ul li a:hover{
+    color: #fff;
+}
+.spmenus{
+    position: relative;
+}
+.spmenus:hover .sbmenus{
+    display: block;
+}
+.sbmenus{
+    position: absolute;
+    top:43px;
+    left:-2px; 
+    display: none;
+
+}
+.sbmenus li{
+    display: block !important;
+    width: 200px;
+    margin: 5px;
+    background-color:#eeae37; 
+    border-radius: 10px;
+
+}
+.menus .contbtn{
+    background-color: #e4a42e;
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin: 0px 6px;
+}
+.contbtn a{
+    color: #fff;
+
+}
+header{
+    display: flex;
+    z-index: 10;
+    justify-content: space-around;
+    align-items: center;
+    background-color:rgb(250, 195, 123);
+    width: 100%;
+    padding: 0px 50px ;
+ 
+}
+.Me{
+    background-image: url('../assest/image.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 100vh;
+    padding: 70px 30px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.Mycontent{
+    background-color: transparent;
+    padding: 20px 0px;
+    margin: 50px 0;
+    justify-content: center;
+    text-align: center;
+    width: 500px;
+    height: 30vh;
+    color: #e9c074;
+}
+.Mycontent h1{
+    padding: 10px;
+    font-size: 40px;
+}
+.Mycontent p{
+    padding: 10px;
+    font-size: 20px;
+}
+.btns button {
+    padding: 15px 20px;
+    border: none;
+    border-radius: 10px;
+}
+.btns button:nth-child(1){
+    background-color:#db9758;
+    font-size: 15px;
+    color:#fff;
+}
+.btns button:nth-child(2){
+    background-color:#db9758;
+    font-size: 15px;
+    color:#fff;
+}
+.learnpart{
+    padding:50px 60px;
+    background-color: #f0daaf;
+}
+.headpart{
+    padding: 20px 20px;
+}
+.headpart h1{
+     font-size: 50px;
+     padding:10px;
+}
+.headpart p{
+    font-size: 25px;
+    padding: 0px 10px;
+}
+.headpart .line{
+    border: 3px solid  #e7b653;
+    width: 200px;
+    margin: 20px 10px;
+    border-radius: 10px;
+}
+.learnbox{
+    background-color: #e4b55f;
+    padding: 10px 10px;
+    margin: 10px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    border: 1px solid ;
+    width: 600px;
+}
+.licon{
+    padding: 5px 20px;
+    margin: 5px 10px;
+    font-size: 30px;
+    color: #fff;
+}
+.lcontent h3{
+    font-size: 25px;
+    padding: 10px;
+}
+.lcontent p{
+    font-size: 18px;
+    padding: 5px;
+}
+.learningbox{
+    padding: 10px 10px;
+    margin: 10px 0px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.learneffective{
+background: linear-gradient(90deg,rgba(145, 230, 180, 1) 0%, rgba(237, 221, 83, 1) 73%);
+border-radius: 20px;
+}
+.button {
+    background: linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    height: 200px;
+    padding: 80px 500px;
+}
+.btns1 button {
+    padding: 15px 20px;
+    border: none;
+    border-radius: 10px;
+}
+.btns1 button:nth-child(1){
+    background-color: #9c680754;
+    font-size: 15px;
+    color:#fff;
+}
+.btns1 button:nth-child(2){
+    background-color: #fff;
+    font-size: 15px;
+    color:#000;
+}
+.btns1 button:nth-child(3){
+    background-color: #000;
+    font-size: 15px;
+    color:#fff;
+}
+
+.teamsec{
+   padding: 70px 60px;
+   background-color: #b1a6b1;
+   height: 650px;
+}
+.teamember img{
+    padding: 17px;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: #e7b653;
+    box-shadow: -1px 6px 2px 3px #2e30307d ;
+}
+.teamember{
+    background-color: #947845;
+    text-align: center;
+    padding: 15px;
+    margin: 10px 0;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 1px 4px 5px #0000008a;
+}
+.team{
+    position: relative;
+    padding: 10px;
+    margin: 45px;
+}
+.info {
+    background-color: #fff;
+    padding: 25px 20px;
+    margin: 5px -25px;
+    text-align: center;
+    border-radius: 10px;
+    width: 250px;
+    position: absolute;
+    bottom: -25px;
+}
+.allteam{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.formsection{
+     padding: 70px 60px;
+    background-color: #f0f0ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.formleft {
+   padding: 20px 30px;
+    margin: 10px 10px;
+    color: #947845;
+    width: 600px;
+    height: 500px;
+
+}
+.formleft h1{
+    padding: 10px;
+    font-size: 37px;
+    font-style: italic;
+    color: #7c7676;
+}
+.formleft p{
+     padding: 10px;
+    font-size: 20px;
+    color: #928888;
+}
+.formleft .btns{
+    padding: 10px 10px;
+    margin: 10px;
+}
+.formright {
+    padding: 20px 30px;
+    margin: 10px 10px;
+    color:#5c5454;
+    width: 600px;
+    background-color:  #ccccd6;
+    border-radius: 50px;
+
+}
+.formright h3 {
+    text-align: center;
+    font-size: 38px;
+    padding: 5px;
+}
+.formright p {
+     padding: 5px;
+    text-align: center;
+}
+.formright .inputs {
+    padding: 10px 5px;
+    margin: 6px 0;
+}
+.formright .inputs input,.formright .inputs textarea{
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-bottom: 2px solid;
+    outline: none;
+    color:  #c78c15;
+}
+.formright .inputs p{
+    color: red;
+    text-align: start;
+}
+.formright input::placeholder {
+    color:  #e7b653;
+    font-size: 13px;
+    font-weight: 600;
+
+}
+footer{
+    background-color: #858181;
+    padding: 70px 60px;
+    display: flex;
+    justify-content: space-around;
+    align-items: start;
+}
+.footerbox{
+    /* background-color: #947845; */
+    padding: 10px 20px;
+    margin: 10px;
+    width: 300px;
+    color: #fff;
+}
+.footerbox h3{
+    padding: 10px;
+    font-size: 25px;
+}
+.footerbox p {
+    padding: 10px;
+    font-size: 15px;
+}
+.footerbox ul li {
+    padding: 10px;
+    list-style-type: none;
+}
+.footerbox ul li a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    padding: 10px;
+}
+.footerbox ul li a:hover{
+    color: #c78c15;
+}
+.footerbox ul li a span{
+    padding: 0px 10px;
+    color: #352f25;
+}
+.bhuvi h3{
+    padding: 10px 20px;
+    margin: 10px;
+    width: 300px;
+    color: #fff;
+
+}
+
+
+
+.form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 30px;
+    margin: 10px 10px;
+}
+
+.form form {
+    width: 500px;
+    padding: 10px;
+    background-color: #e69233;
+}
+
+.form .inputs {
+    padding: 10px 10px;
+    margin: 5px 0;
+}
+
+.form .inputs p {
+    padding: 5px 0;
+    color: red;
+    font-size: 16px;
+}
+
+.form input {
+    padding: 10px;
+    width: 100%;
+    outline: none;
+}
+
+.form label {
+    font-weight: 600;
+    padding: 5px 0;
+}
+
+.form button {
+    padding: 15px 30px;
+    outline: none;
+    border: 1px solid #780535;
+    background-color: #c2973b;
+    color: #780535;
+    border-radius: 10px;
+
+    &:hover {
+        background-color: #ecb829;
+        color: #f0f0ff;
+    }
+}
+
+
+   @media (max-width: 480px) {
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+
+    header {
+        width: 100%;
+        height: 100px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+        position: relative;
+    }
+
+    .logo {
+        width: auto;
+        margin: 0;
+        padding: 0;
+        justify-content: flex-start;
+    }
+
+    .logoimg img {
+        width: 65px;
+        max-width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .micon i {
+        display: block;
+        color: #ce3a3a;
+        font-size: 30px;
+        padding: 5px;
+        width: auto;
+    }
+
+    .menus {
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        right: auto;
+        width: 100%;
+        margin: 0;
+        padding: 15px;
+        background-color: #f1b23c;
+        z-index: 1000;
+    }
+
+    .menus.open {
+        display: block;
+        left: 0;
+        right: auto;
+    }
+
+    .menus ul {
+        margin: 0;
+        padding: 0;
+    }
+
+    .menus ul li {
+        display: block;
+        width: 100%;
+        margin: 5px 0;
+        padding: 10px;
+        background-color: #ecc57c;
+    }
+
+    .menus ul li a {
+        font-size: 16px;
+    }
+
+    .sbmenus {
+        position: static;
+        width: 100%;
+    }
+
+    .sbmenus li {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    .Me {
+        width: 100%;
+        min-height: 100vh;
+        height: auto;
+        padding: 30px 15px;
+        margin: 0;
+        background-size: cover;
+        background-position: center center;
+        background-attachment: scroll;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+    }
+
+    .Mycontent {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 0;
+        padding: 15px 0;
+        text-align: center;
+    }
+
+    .Mycontent h1 {
+        font-size: clamp(30px, 8vw, 40px);
+        line-height: 1.2;
+        padding: 10px 0;
+        overflow-wrap: break-word;
+    }
+
+    .Mycontent p {
+        font-size: 18px;
+        line-height: 1.4;
+        padding: 10px 0;
+    }
+
+    .btns {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .btns button {
+        padding: 14px 18px;
+        font-size: 15px;
+    }
+
+    .learnpart {
+        width: 100%;
+        padding: 35px 15px;
+    }
+
+    .headpart {
+        padding: 10px 0;
+    }
+
+    .headpart h1 {
+        font-size: 32px;
+        margin: 0;
+        padding: 10px 0;
+    }
+
+    .headpart p {
+        font-size: 18px;
+        line-height: 1.5;
+        padding: 10px 0;
+    }
+
+    .headpart .line {
+        width: 150px;
+        margin: 15px 0;
+    }
+
+    .learningbox {
+        width: 100%;
+        display: block;
+        padding: 0;
+        margin: 15px 0;
+    }
+
+    .learnbox {
+        width: 100%;
+        margin: 15px 0;
+        padding: 10px;
+        display: flex;
+        gap: 10px;
+        border: none;
+        background-color: transparent;
+    }
+
+    .lcontent h3 {
+        font-size: 21px;
+    }
+
+    .lcontent p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .button {
+        width: 100%;
+        height: auto;
+        padding: 30px 15px;
+        text-align: center;
+    }
+
+    .btns1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .btns1 button {
+        max-width: 100%;
+    }
+
+    .teamsec {
+        width: 100%;
+        height: auto;
+        padding: 40px 15px;
+        margin: 0;
+    }
+
+    .allteam {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+        gap: 60px;
+    }
+
+    .team {
+        margin: 10px 0;
+        padding: 10px;
+    }
+
+    .teamember {
+        max-width: 200px;
+        max-height: 200px;
+    }
+
+    .info {
+        max-width: 250px;
+        width: 100%;
+        margin: 0;
+    }
+
+    .formsection {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        padding: 30px 15px;
+        margin: 0;
+    }
+
+    .formleft {
+        width: 100%;
+        height: auto;
+        padding: 15px 5px;
+        margin: 0;
+    }
+
+    .formleft h1 {
+        font-size: 30px;
+    }
+
+    .formleft p {
+        font-size: 17px;
+        line-height: 1.5;
+    }
+
+    .formright {
+        width: 100%;
+        padding: 20px 15px;
+        margin: 15px 0;
+        border-radius: 25px;
+    }
+
+    .formright h3 {
+        font-size: 28px;
+    }
+
+    .formright .inputs input,
+    .formright .inputs textarea {
+        width: 100%;
+        max-width: 100%;
+    }
+    footer {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        padding: 25px 15px;
+        margin: 0;
+    }
+
+    .footerbox {
+        width: 100%;
+        margin: 10px 0 !important;
+        padding: 10px 0;
+    }
+
+    .footerbox h3 {
+        width: 100%;
+        padding: 10px 0;
+        font-size: 23px;
+    }
+
+    .footerbox p {
+        font-size: 15px;
+    }
+
+    .map-continer {
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    .map-continer iframe {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: 250px;
+        border: 0;
+    }
+
+    .bhuvi h3 {
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+}
+
+@media (max-width: 350px) {
+
+    .Mycontent h1 {
+        font-size: 28px;
+    }
+
+    .Mycontent p {
+        font-size: 16px;
+    }
+
+    .btns button {
+        padding: 12px;
+    }
+
+    .formright {
+        padding: 15px 10px;
+    }
+}
+
+    
